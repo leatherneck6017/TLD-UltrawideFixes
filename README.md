@@ -30,7 +30,7 @@ Find them in OPTIONS > MOD SETTINGS > ULTRAWIDE FIXES. Changes show up right awa
 - **Custom vertical FOV**: used in Custom mode.
 - **Aspect override**: advanced. 0 reads the aspect from the game's saved resolution.
 - **Offset X / Y / Z**: moves held items right, up and away from you, in meters. The default Offset X depends on your screen's aspect ratio: it's 0 on 16:9 or narrower, about 0.1 on 21:9 and 0.3 on 32:9. It follows your screen if you change resolution, until you change it yourself.
-- **Mirror offset for left-hand items** and **Blend offset while aiming**: keep left-hand items like the crank lamp on the right side and keep the sights centered while aiming.
+- **Mirror offset for left-hand items** and **Blend offset while aiming**: keep left-hand items like the crank lamp on the left side and keep the sights centered while aiming.
 - **Center menus**: keeps the ESC menus (PAUSE, OPTIONS and the pages in them) inside a centered 16:9-wide area. Does nothing on 16:9 or narrower screens.
 - **Fix crank lamp arms**: if the Crank Lamp mod leaves its arm animation attached after cranking, this removes it so your hands go back to normal. Does nothing without that mod.
 - **Log key**: P by default. Writes a short summary of the screen, mod settings, cameras, held item, aim, menus and crank lamp fix to the MelonLoader log.
